@@ -1,0 +1,7 @@
+{
+  "name": "rag",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A basic JavaScript project for retrieval-augmented generation.",
+  "type": "module"
+}
